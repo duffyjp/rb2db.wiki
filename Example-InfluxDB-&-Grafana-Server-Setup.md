@@ -2,7 +2,7 @@
 
     sudo apt-get update
     sudo apt-get upgrade
-    sudo apt-get install linux-virtual-lts-xenial apt-transport-https bash-completion
+    sudo apt-get install linux-virtual-lts-xenial apt-transport-https bash-completion nano
 
 
 ## INFLUX DB
